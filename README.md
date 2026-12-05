@@ -4,7 +4,13 @@ Relógio linear de 24 horas para a área de trabalho do Windows. Gratuito e de c
 
 *A 24 hour linear clock for the Windows desktop: one bar of 48 half hour blocks that lights up as the day goes by.*
 
-Na Microsoft Store: https://apps.microsoft.com/detail/9NZQ5CH2GDPW
+## Baixar
+
+- **Microsoft Store:** https://apps.microsoft.com/detail/9NZQ5CH2GDPW (atualiza sozinho).
+- **Executável pronto:** em [Releases](https://github.com/erisfernandes/e-clock-linear/releases/latest), baixe o
+  `e-clock.exe` e abra. Não precisa instalar. O Windows pode mostrar "O Windows protegeu o computador" porque o
+  arquivo não é assinado: clique em **Mais informações** e depois em **Executar assim mesmo**. A versão da Store não
+  mostra esse aviso.
 
 ![e-clock no estilo Digital](docs/captura.png)
 
@@ -38,15 +44,6 @@ ruff check .
 python -m pytest -q
 ```
 
-## Gerar o executável
-
-```powershell
-.\empacotar\gerar.ps1
-```
-
-Sai em `dist\e-clock\e-clock.exe` e num zip portátil. Com `-Msix` o script também monta um pacote MSIX (veja os
-parâmetros no começo de `empacotar\gerar.ps1`).
-
 ## Onde fica cada coisa
 
 | O quê | Onde |
@@ -55,7 +52,6 @@ parâmetros no começo de `empacotar\gerar.ps1`).
 | Textos da interface | `eclock/textos.py` |
 | Regra do relógio (testada) | `eclock/core.py` e `tests/` |
 | Janela e menu | `eclock/app.py` e `eclock/menu.py` |
-| Ícone e capturas | `loja/artes.py` |
 
 ## Licença
 
